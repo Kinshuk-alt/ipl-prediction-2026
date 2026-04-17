@@ -1,0 +1,75 @@
+match_id,team1,team2,venue,toss_winner,predicted_winner,projected_first_ings_score,team1_win_prob,team2_win_prob
+1,KKR,RCB,"Eden Gardens, Kolkata",RCB,RCB,179,0.3894,0.6106
+2,SRH,RR,"Rajiv Gandhi International Stadium, Hyderabad",RR,SRH,243,0.8985,0.1015
+3,CSK,MI,"MA Chidambaram Stadium, Chennai",CSK,CSK,172,0.8488,0.1512
+4,DC,LSG,"ACA-VDCA Cricket Stadium, Vishakhapatnam",DC,LSG,209,0.1083,0.8917
+5,GT,PBKS,"Narendra Modi Stadium, Ahmedabad",GT,PBKS,225,0.0853,0.9147
+6,RR,KKR,"Barsapara Stadium, Guwahati",KKR,KKR,158,0.0226,0.9774
+7,SRH,LSG,"Rajiv Gandhi International Stadium, Hyderabad",LSG,LSG,211,0.1322,0.8678
+8,CSK,RCB,"MA Chidambaram Stadium, Chennai",CSK,RCB,184,0.0484,0.9516
+9,GT,MI,"Narendra Modi Stadium, Ahmedabad",MI,GT,199,0.9952,0.0048
+10,DC,SRH,"ACA-VDCA Cricket Stadium, Vishakhapatnam",SRH,DC,173,0.9701,0.0299
+11,RR,CSK,"Barsapara Stadium, Guwahati",CSK,CSK,175,0.0569,0.9431
+12,MI,KKR,"Wankhede Stadium, Mumbai",MI,KKR,153,0.421,0.579
+13,LSG,PBKS,"Ekana Cricket Stadium, Lucknow",PBKS,PBKS,168,0.1059,0.8941
+14,RCB,GT,"M. Chinnaswamy Stadium, Bangalore",GT,GT,167,0.0105,0.9895
+15,KKR,SRH,"Eden Gardens, Kolkata",SRH,KKR,191,0.9384,0.0616
+16,LSG,MI,"Ekana Cricket Stadium, Lucknow",MI,LSG,196,0.9921,0.0079
+17,CSK,DC,"MA Chidambaram Stadium, Chennai",DC,DC,169,0.2031,0.7969
+18,PBKS,RR,"New PCA Cricket Stadium, Mullanpur",PBKS,RR,208,0.1486,0.8514
+19,SRH,GT,"Rajiv Gandhi International Stadium, Hyderabad",GT,GT,162,0.0392,0.9608
+20,MI,RCB,"Wankhede Stadium, Mumbai",MI,RCB,201,0.1137,0.8863
+21,KKR,LSG,"Eden Gardens, Kolkata",KKR,LSG,214,0.0266,0.9734
+22,PBKS,CSK,"New PCA Cricket Stadium, Mullanpur",PBKS,PBKS,181,0.9618,0.0382
+23,GT,RR,"Narendra Modi Stadium, Ahmedabad",RR,GT,215,0.8692,0.1308
+24,RCB,DC,"M. Chinnaswamy Stadium, Bangalore",DC,DC,170,0.0105,0.9895
+25,CSK,KKR,"MA Chidambaram Stadium, Chennai",KKR,KKR,133,0.1228,0.8772
+26,LSG,GT,"Ekana Cricket Stadium, Lucknow",LSG,LSG,187,0.6891,0.3109
+27,SRH,PBKS,"Rajiv Gandhi International Stadium, Hyderabad",PBKS,SRH,226,0.8447,0.1553
+28,RR,RCB,"Sawai Mansingh Stadium, Jaipur",RCB,RCB,175,0.4934,0.5066
+29,DC,MI,"Arun Jaitley Stadium, Delhi",DC,DC,201,0.9849,0.0151
+30,LSG,CSK,"Ekana Cricket Stadium, Lucknow",CSK,CSK,172,0.1308,0.8692
+31,PBKS,KKR,"New PCA Cricket Stadium, Mullanpur",PBKS,PBKS,144,0.9059,0.0941
+32,DC,RR,"Arun Jaitley Stadium, Delhi",RR,RR,192,0.3697,0.6303
+33,MI,SRH,"Wankhede Stadium, Mumbai",MI,MI,173,0.9457,0.0543
+34,RCB,PBKS,"M. Chinnaswamy Stadium, Bangalore",PBKS,PBKS,128,0.2344,0.7656
+35,GT,DC,"Narendra Modi Stadium, Ahmedabad",GT,GT,195,0.8931,0.1069
+36,RR,LSG,"Sawai Mansingh Stadium, Jaipur",LSG,LSG,189,0.0648,0.9352
+37,PBKS,RCB,"New PCA Cricket Stadium, Mullanpur",RCB,PBKS,170,0.8099,0.1901
+38,MI,CSK,"Wankhede Stadium, Mumbai",MI,MI,169,0.8148,0.1852
+39,KKR,GT,"Eden Gardens, Kolkata",KKR,GT,194,0.0659,0.9341
+40,LSG,DC,"Ekana Cricket Stadium, Lucknow",DC,DC,170,0.1308,0.8692
+41,SRH,MI,"Rajiv Gandhi International Stadium, Hyderabad",SRH,MI,160,0.111,0.889
+42,RCB,RR,"M. Chinnaswamy Stadium, Bangalore",RR,RR,194,0.479,0.521
+43,CSK,SRH,"MA Chidambaram Stadium, Chennai",SRH,CSK,161,0.7362,0.2638
+44,KKR,PBKS,"Eden Gardens, Kolkata",PBKS,PBKS,160,0.2052,0.7948
+45,MI,LSG,"Wankhede Stadium, Mumbai",LSG,LSG,199,0.0867,0.9133
+46,DC,RCB,"Arun Jaitley Stadium, Delhi",RCB,DC,167,0.5312,0.4688
+47,RR,GT,"Sawai Mansingh Stadium, Jaipur",RR,RR,198,0.9517,0.0483
+48,DC,KKR,"Arun Jaitley Stadium, Delhi",DC,KKR,178,0.316,0.684
+49,CSK,PBKS,"MA Chidambaram Stadium, Chennai",PBKS,PBKS,164,0.1435,0.8565
+50,RR,MI,"Sawai Mansingh Stadium, Jaipur",RR,RR,199,0.5391,0.4609
+51,GT,SRH,"Narendra Modi Stadium, Ahmedabad",SRH,GT,203,0.9782,0.0218
+52,RCB,CSK,"M. Chinnaswamy Stadium, Bangalore",CSK,CSK,180,0.0105,0.9895
+53,KKR,RR,"Eden Gardens, Kolkata",KKR,RR,204,0.0283,0.9717
+54,PBKS,LSG,"HPCA Stadium, Dharamshala",LSG,LSG,207,0.084,0.916
+55,SRH,DC,"Rajiv Gandhi International Stadium, Hyderabad",SRH,SRH,172,0.7781,0.2219
+56,MI,GT,"Wankhede Stadium, Mumbai",GT,GT,159,0.0372,0.9628
+57,KKR,CSK,"Eden Gardens, Kolkata",KKR,CSK,183,0.1501,0.8499
+58,RCB,KKR,"M. Chinnaswamy Stadium, Bangalore",RCB,KKR,159,0.1969,0.8031
+59,RR,PBKS,"Sawai Mansingh Stadium, Jaipur",PBKS,PBKS,169,0.467,0.533
+60,DC,GT,"Arun Jaitley Stadium, Delhi",GT,GT,171,0.1114,0.8886
+61,LSG,SRH,"Ekana Cricket Stadium, Lucknow",SRH,LSG,187,0.9739,0.0261
+62,CSK,RR,"Arun Jaitley Stadium, Delhi",RR,RR,189,0.3893,0.6107
+63,MI,DC,"Wankhede Stadium, Mumbai",DC,DC,166,0.0644,0.9356
+64,GT,LSG,"Narendra Modi Stadium, Ahmedabad",GT,LSG,217,0.2906,0.7094
+65,RCB,SRH,"Ekana Cricket Stadium, Lucknow",RCB,RCB,175,0.9532,0.0468
+66,PBKS,DC,"Sawai Mansingh Stadium, Jaipur",DC,DC,175,0.2771,0.7229
+67,GT,CSK,"Narendra Modi Stadium, Ahmedabad",CSK,GT,181,0.7445,0.2555
+68,KKR,SRH,"Arun Jaitley Stadium, Delhi",SRH,KKR,187,0.9384,0.0616
+69,PBKS,MI,"Sawai Mansingh Stadium, Jaipur",PBKS,PBKS,190,0.9141,0.0859
+70,LSG,RCB,"Ekana Cricket Stadium, Lucknow",RCB,LSG,174,0.6668,0.3332
+71,PBKS,RCB,"New PCA Cricket Stadium, Mullanpur",RCB,PBKS,170,0.8099,0.1901
+72,GT,MI,"New PCA Cricket Stadium, Mullanpur",MI,GT,194,0.9865,0.0135
+73,PBKS,MI,"Narendra Modi Stadium, Ahmedabad",PBKS,PBKS,195,0.9757,0.0243
+74,RCB,PBKS,"Narendra Modi Stadium, Ahmedabad",PBKS,RCB,168,0.8289,0.1711

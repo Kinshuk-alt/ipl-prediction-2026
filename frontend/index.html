@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL 2026 Match Predictor</title>
+    <meta name="description" content="AI-Powered IPL 2026 Match Predictions and Innings Score Projections.">
+    <!-- Google Fonts: Inter and Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-anim"></div>
+    
+    <main class="container">
+        <header class="header">
+            <h1 class="logo">IPL <span class="accent-text">Predictor</span></h1>
+            <p class="subtitle">AI-driven match analytics and forecasting for the 2026 season</p>
+        </header>
+
+        <section class="glass-panel main-panel">
+            <form id="prediction-form" class="form-grid">
+                
+                <!-- Team Selection -->
+                <div class="input-group">
+                    <label for="team1">Team 1 (Batting First)</label>
+                    <select id="team1" name="team1" required>
+                        <option value="" disabled selected>Select Team 1</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="team2">Team 2 (Bowling First)</label>
+                    <select id="team2" name="team2" required>
+                        <option value="" disabled selected>Select Team 2</option>
+                    </select>
+                </div>
+
+                <!-- Venue & Toss -->
+                <div class="input-group">
+                    <label for="venue">Match Venue</label>
+                    <select id="venue" name="venue" required>
+                        <option value="" disabled selected>Select Venue</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="toss_winner">Toss Winner</label>
+                    <select id="toss_winner" name="toss_winner" required>
+                        <option value="" disabled selected>Select Toss Winner</option>
+                    </select>
+                </div>
+
+                <div class="submit-wrapper">
+                    <button type="submit" id="predict-btn" class="btn-primary">
+                        <span class="btn-text">Generate Prediction</span>
+                        <div class="loader hidden" id="btn-loader"></div>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Prediction Result Container -->
+        <section id="result-container" class="glass-panel result-panel hidden">
+            <div class="result-header">
+                <h2>Prediction Analytics</h2>
+                <div class="status-indicator"></div>
+            </div>
+            
+            <div class="result-cards">
+                <div class="stat-card">
+                    <div class="stat-label">Projected Winner</div>
+                    <div class="stat-value highlight-win" id="res-winner">--</div>
+                    <div class="win-prob-bar-container">
+                        <div class="win-prob-bar" id="win-prob-bar"></div>
+                    </div>
+                    <div class="stat-subtext" id="res-prob">--</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-label">Projected 1st Innings Score</div>
+                    <div class="stat-value highlight-score" id="res-score">--</div>
+                    <div class="stat-subtext">Estimated total runs</div>
+                </div>
+            </div>
+            
+            <div class="matchup-visual">
+                <div class="team-bubble" id="res-team1">T1</div>
+                <div class="vs-badge">VS</div>
+                <div class="team-bubble" id="res-team2">T2</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
